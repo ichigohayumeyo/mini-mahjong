@@ -25,3 +25,18 @@
 3. CPUの打牌ロジックを改善
 4. UI/演出の調整
 5. オンライン対戦用にゲーム状態管理をサーバー側へ分離
+
+
+## v0.2 UI improvements
+- Highlight newly drawn tile with green glow and a 「ツモ」 label.
+- Glow the reach button when reach is available.
+- Mark discards that leave the hand in tenpai; selecting one declares reach as part of that discard.
+- Display explicit reach status beside player name and hand heading.
+
+
+## v0.3 visual and scoring update
+- Refreshed the landing page with a clearer three-step beginner guide.
+- Added beginner-friendly explanations of 同順 and 同刻.
+- Added provisional bonuses: 同順 (+1) when the two sequences have the same numbers in different suits; 同刻 (+1) when the two triplets have the same number in different suits; 清一色 (+3) when all tiles use one suit. These are prototype-specific values and are not claimed to match an official score table.
+- Win dialog displays the scoring breakdown.
+- Added responsive visual polish, draw/reach animations, and win-dialog effects.
